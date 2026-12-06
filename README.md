@@ -20,3 +20,6 @@ There are totally 6 காண்டம்(kaandam) they are:
 To know more visit: https://en.wikipedia.org/wiki/Ramavataram
 
 the files here maybe partially completed when u see it, but the work is going on. the next time you see, more poems and its meanings will be added
+
+__***Important note: The work is mostly done in Tamil language, only the meaning of the poem can be found in English language*
+**__
